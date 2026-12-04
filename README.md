@@ -1,87 +1,67 @@
-<!-- Header Banner / Intro -->
-<div align="center">
+# Hi, I'm Vaibhav Verma 👋
 
-# Hi there, I'm Vaibhav Verma 👋
+**CS × AI undergraduate · Builder · Photographer · Storyteller**
 
-### **Building things. Capturing moments. Expressing ideas.**
+> I build practical software for real people, explore local AI systems, and turn moments into stories.
 
-[![Portfolio](https://img.shields.io/badge/Between%20Frames-Portfolio-0f172a?style=for-the-badge&logo=google-photos&logoColor=white)](https://vbhvworks.my.canva.site)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaibhav-vv)
-[![Email](https://img.shields.io/badge/Email-Reach%20Out-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaibhavnsverma@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Between_Frames-111827?style=for-the-badge)](https://vbhvworks.my.canva.site)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vaibhav_Verma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaibhav-vv)
+[![Email](https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaibhavnsverma@gmail.com)
 
-</div>
+## 🚀 About Me
 
----
+- 🎓 Computer Science & Artificial Intelligence undergraduate at **Plaksha University** (Class of 2028)
+- 🧠 Interested in **AI/ML, small language models, local inference, RAG, and full-stack product development**
+- 🛠️ I enjoy turning constrained, everyday problems into useful, accessible tools
+- 🎬 Vice President of **Lamhe**, my university's filmmaking and photography club
+- ✍️ Co-author of *Soul Code* and writer of fiction and reflections
+- 🏔️ Usually chasing mountains, sunsets, or the next ambitious side project
 
-### 🚀 About Me
-- 🔭 **CS & AI Undergrad** at Plaksha University (Class of 2028).
-- 💡 Passionate about building software for specific people with real problems, exploring open-weights SLMs, and local inference pipelines.
-- 🎨 **Vice President of Lamhe** (Filmmaking & Photography Club); former Editing Lead.
-- ✍️ Co-author of *Soul Code* (anthology) and fiction/reflection writer.
+## 🧰 Technology
 
----
+| Area | Tools |
+| --- | --- |
+| Languages | Python · C++ · JavaScript · SQL |
+| AI & Data | LangChain · ChromaDB · LLM APIs · Pandas · scikit-learn |
+| Web | React · Tailwind CSS · FastAPI · Express · Streamlit |
+| Systems & Tools | Docker · Git · Linux · PostgreSQL · Firebase |
 
-### 🛠️ Tech Stack & Tools
+## 🔭 Currently Building
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38Bdf8?style=flat-square&logo=tailwind-css&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
-| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) |
-| **Databases & Tools** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
+- **Lamhe Asset Forge** — media archive tooling for duplicate detection, compression, keeper selection, metadata cleanup, and upcoming face grouping across a 300+ GB collection
+- **EkagraAI** — adaptive learning and retrieval-augmented education tailored to a learner's stage
+- **MediDist** — a phone-first pharmaceutical stock management and ERP experience with low-stock alerts, credit tracking, and voice-assisted workflows
 
----
+## 🗂️ Selected Projects
 
-### 💻 What I'm Working On Right Now
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Lamhe Asset Forge](https://github.com/imVVerma/lamhe-asset-forge) | Organizes and cleans large club media archives | Python · Streamlit |
+| [Grievance Redressal Platform](https://github.com/imVVerma/Grievance-Redressal-Platform) | Anonymous-first university complaint portal with private tracking and department workflows | Full-stack |
+| [EkagraAI](https://github.com/imVVerma/EkagraAI) | Pedagogy-aware educational chatbot with state machines and domain knowledge | Python · RAG · ChromaDB |
+| [ToolForge](https://github.com/imVVerma/ToolForge) | A growing collection of practical local-first utilities | Python |
+| [Suki for Windows](https://github.com/imVVerma/Suki-For-Win) | Desktop assistant experiment for Windows | Desktop app |
+| [DocForge](https://github.com/imVVerma/DocForge) | Local document conversion, merging, and OCR | Python |
+| [GPU Goblins](https://github.com/imVVerma/GPU_Goblins-Deep-Learning) | Deep-learning experiments and lab work | Python · ML |
+| [Mochi Desktop Pet](https://github.com/imVVerma/Mochi_Desktop_Pet) | An expressive desktop companion experiment | Desktop app |
 
-- **Lamhe Asset Forge:** Building duplicate detection, compression, and upcoming face grouping for our club's growing ~300GB photo archive.
-- **EkagraAI (ILGC Project):** Collaborating on a learning chatbot matching pedagogy to learners at different stages; contributing to knowledge retrieval banks.
-- **MediDist:** Developing a phone-first ERP for wholesale pharmaceutical stockists featuring low-stock alerts, rolling credit tracking, and voice-assisted workflows.
+## 📊 GitHub Activity
 
----
+![Vaibhav's GitHub stats](https://github-readme-stats.vercel.app/api?username=imVVerma&show_icons=true&theme=tokyonight&hide_border=true)
 
-### 📂 Selected Projects
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=imVVerma&layout=compact&theme=tokyonight&hide_border=true)
 
-<details>
-<summary><b>Lamhe Asset Forge</b> (Streamlit / Desktop Tool)</summary>
-A desktop and Streamlit-backed utility built to tackle 300GB+ of club media archives. Automatically identifies duplicates, recommends keepers based on image quality, strips GPS metadata, and supports resumable batches.
-</details>
+## 🌱 Beyond the Terminal
 
-<details>
-<summary><b>Grievance Redressal Platform (GAP)</b> (Full-Stack University Platform)</summary>
-University complaint portal featuring default anonymous submission with opt-in identity reveal, secure private tracking codes, 6-stage status workflows, and department-level access controls.
-</details>
+- **Visual storyteller:** Landscapes, silhouettes, sunsets, and candid campus moments
+- **Community builder:** Leading Lamhe and previously contributing to Kartavya and organizing ConfAI
+- **Creative side:** Photography, filmmaking, writing, and the occasional *Harry Potter* rabbit hole
+- **Core mindset:** Build useful things, learn continuously, and leave systems better than I found them
 
-<details>
-<summary><b>EkagraAI Chatbot</b> (RAG / Educational Platform)</summary>
-An adaptive learning platform implementing state-machine pedagogies and Kautilya's Arthashastra domain knowledge using Python, ChromaDB, and LLMs.
-</details>
+## 🤝 Let's Connect
 
-<details>
-<summary><b>Suki for Windows & DocForge</b> (Utility Recreations)</summary>
-Experimental recreations—<b>Suki</b> exploring the desktop companion experience of Wispr Flow on Windows, and <b>DocForge</b> providing local-first document conversion, merging, and OCR tools.
-</details>
+I'm always interested in thoughtful collaborations, ambitious student projects, AI experiments, and ideas that make everyday life easier.
 
----
-
-### 🌱 Beyond Code & Terminal
-- **Visual Arts:** Capturing landscapes, sunsets, silhouettes, and candid moments around campus. 
-- **Leadership & Community:** Serving as Vice President of **Lamhe**, and previously driving content campaigns for **Kartavya** (Social Service Club) and organizing **ConfAI**.
-- **Fun Facts:** Certified Potterhead, mountain seeker, and professional reel-scroller.
-
----
-
-<div align="center">
-
-### 📊 GitHub Stats
-
-[![GitHub Streak](https://img.shields.io/badge/GitHub-imVVerma-1e1e2e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/imVVerma)
-[![Languages](https://img.shields.io/badge/Core-Python_%7C_C++_%7C_React_%7C_FastAPI-1e1e2e?style=for-the-badge&logo=codeforces&logoColor=38bdf8)](https://github.com/imVVerma?tab=repositories)
-
-| Metric | Status |
-| :--- | :--- |
-| **Primary Focus** | AI/ML, SLM Inference, Full-Stack Apps |
-| **Current Tools** | Python, React, FastAPI, Docker, Linux |
-| **Active Projects** | Lamhe Asset Forge, EkagraAI, MediDist |
-
-</div>
+- Portfolio: https://vbhvworks.my.canva.site
+- LinkedIn: https://www.linkedin.com/in/vaibhav-vv
+- Email: vaibhavnsverma@gmail.com
